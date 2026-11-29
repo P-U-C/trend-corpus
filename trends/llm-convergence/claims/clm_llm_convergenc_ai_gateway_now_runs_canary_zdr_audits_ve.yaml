@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_ai_gateway_now_runs_canary_zdr_audits_ve
+type: claim
+theme_id: llm-convergence
+claim: "On 23 November 2026, Vercel announced that its AI Gateway runs canary audits against inference providers to detect prompt content read outside the inference path. Each audit sends unique URLs in normal inference prompts, requesting Zero Data Retention for covered providers and including non-ZDR provider-model pairs as positive controls; any request to a canary URL is recorded with the provider, model, and audit run."
+category: technical
+source_ids:
+  - src_llm_convergence_ai_gateway_now_runs_canary_zdr_audits
+date_of_evidence: "2026-11-23"
+evidence_at: "2026-11-23"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
