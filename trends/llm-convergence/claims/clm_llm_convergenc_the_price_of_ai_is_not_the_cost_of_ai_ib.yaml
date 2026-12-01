@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_the_price_of_ai_is_not_the_cost_of_ai_ib
+type: claim
+theme_id: llm-convergence
+claim: "IBM states that enterprise AI economics must be measured as total cost per useful outcome, including tokens, retries, tools, infrastructure, review, and unresolved work, rather than token spend alone. Its illustrative coding-assistant example spends USD 30 across 100 bug-fix tasks and produces 60 accepted fixes, equating to USD 0.50 per accepted fix before gateway, observability, and developer-review costs."
+category: corporate
+source_ids:
+  - src_llm_convergence_the_price_of_ai_is_not_the_cost_of_ai
+date_of_evidence: "2026-11-05"
+evidence_at: "2026-11-05"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

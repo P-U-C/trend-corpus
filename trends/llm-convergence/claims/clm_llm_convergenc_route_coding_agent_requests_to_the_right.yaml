@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_route_coding_agent_requests_to_the_right
+type: claim
+theme_id: llm-convergence
+claim: "On November 13, 2026, AWS published an Amazon Bedrock blog post titled \u201cRoute coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard.\u201d The post identifies NVIDIA NeMo Switchyard as the mechanism used to route coding-agent requests to models on Amazon Bedrock."
+category: technical
+source_ids:
+  - src_llm_convergence_route_coding_agent_requests_to_the_right
+date_of_evidence: "2026-11-13"
+evidence_at: "2026-11-13"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
