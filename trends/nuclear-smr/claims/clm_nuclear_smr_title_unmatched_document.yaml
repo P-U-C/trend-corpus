@@ -1,0 +1,18 @@
+id: clm_nuclear_smr_title_unmatched_document
+type: claim
+theme_id: nuclear-smr
+claim: "Standard Nuclear reported that it completed delivery of a full core load of TRISO fuel for Radiant Industry\u2019s Kaleidos microreactor during the third quarter of 2026, which it identified as the first complete TRISO-based reactor core supplied by an independent U.S. manufacturer. Standard Nuclear also executed a definitive fuel supply agreement with Radiant in August 2026."
+category: corporate
+source_ids:
+  - src_nuclear_smr_standard_nuclear_reports_third_quarter_a
+date_of_evidence: "2026-11-12"
+evidence_at: "2026-11-12"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

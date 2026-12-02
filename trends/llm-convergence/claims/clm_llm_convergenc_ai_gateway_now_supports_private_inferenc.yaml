@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_ai_gateway_now_supports_private_inferenc
+type: claim
+theme_id: llm-convergence
+claim: "On November 16, 2026, Vercel announced Private Inference for AI Gateway, enabling Vercel teams to register their own fine-tuned, self-hosted, or prerelease model endpoints as private providers. Private models can be called through AI Gateway\u2019s Chat Completions, Responses, and Messages interfaces, used by Claude Code, Codex, and Cursor, and monitored alongside catalog-model traffic; Vercel states that provider credentials are encrypted and Zero Data Retention can be enabled per provider."
+category: corporate
+source_ids:
+  - src_llm_convergence_ai_gateway_now_supports_private_inferenc
+date_of_evidence: "2026-11-16"
+evidence_at: "2026-11-16"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
