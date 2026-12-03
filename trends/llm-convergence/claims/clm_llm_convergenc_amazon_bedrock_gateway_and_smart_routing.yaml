@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_amazon_bedrock_gateway_and_smart_routing
+type: claim
+theme_id: llm-convergence
+claim: "On December 1, 2026, Amazon Web Services announced gated-preview availability of Amazon Bedrock Gateway and smart routing. Bedrock Gateway controls model access, spending limits, and inference monitoring across Amazon Bedrock and supported external providers, while smart routing selects among user-chosen models; AWS reported early results of comparable quality at 40\u201350% lower inference cost than always using the most capable model in a family."
+category: technical
+source_ids:
+  - src_llm_convergence_amazon_bedrock_gateway_and_smart_routing
+date_of_evidence: "2026-12-01"
+evidence_at: "2026-12-01"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
