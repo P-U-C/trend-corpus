@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_agentcore_gateway_now_supports_bedrock_i
+type: claim
+theme_id: llm-convergence
+claim: "On October 22, 2026, Amazon Web Services announced that Amazon Bedrock AgentCore Gateway supports the Amazon Bedrock InvokeModel and InvokeModelWithResponseStream APIs on its inference endpoint. AgentCore Gateway can route inference requests to an ordered fallback chain of alternative models or providers when the primary destination is throttled, unavailable, returns server errors, or times out; a circuit breaker skips currently failing destinations."
+category: technical
+source_ids:
+  - src_llm_convergence_agentcore_gateway_now_supports_bedrock_i
+date_of_evidence: "2026-10-22"
+evidence_at: "2026-10-22"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

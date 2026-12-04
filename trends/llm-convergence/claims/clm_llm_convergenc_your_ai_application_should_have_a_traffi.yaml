@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_your_ai_application_should_have_a_traffi
+type: claim
+theme_id: llm-convergence
+claim: "On November 24, 2026, Alibaba Cloud introduced AI Gateway Serverless with Standard and Enterprise editions for unified management of LLM APIs, Agent APIs, and MCP Servers. Alibaba Cloud states that its AI Fallback automatically switches model requests to configured backup models after backend 4xx/5xx responses, slow streaming first-packet responses, or gateway-side rate limiting/blocking, while Intelligent Routing supports overall-balance, cost-first, speed-first, and quality-first modes via the `auto/<mode>` model name."
+category: technical
+source_ids:
+  - src_llm_convergence_your_ai_application_should_have_a_traffi
+date_of_evidence: "2026-11-24"
+evidence_at: "2026-11-24"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
