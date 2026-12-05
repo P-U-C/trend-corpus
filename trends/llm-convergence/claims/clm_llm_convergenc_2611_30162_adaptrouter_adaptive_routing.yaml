@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2611_30162_adaptrouter_adaptive_routing
+type: claim
+theme_id: llm-convergence
+claim: "In the 23 November 2026 arXiv paper \u201cAdaptRouter: Adaptive Routing across Evolving Tasks and Models,\u201d Jingpu Yang and coauthors introduce AdaptRouter, a policy-learning model router that selects a frozen expert using query text and expert cards. Across four task stages, the paper reports at most 0.4 points of loss on earlier tasks, compared with up to 7.0 points for feedback-trained routers; expanding the tested pool from three to ten experts raised reported accuracy from 67.2% to 72.1%. On five API models, the paper reports performance exceeding GPT-6.1 Sol and GPT-6 Astra (low) by more than 22 points at under one-third of their cost."
+category: technical
+source_ids:
+  - src_llm_convergence_adaptrouter_adaptive_routing_across_evol
+date_of_evidence: "2026-11-23"
+evidence_at: "2026-11-23"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
