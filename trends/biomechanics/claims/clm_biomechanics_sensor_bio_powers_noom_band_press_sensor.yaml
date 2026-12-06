@@ -1,0 +1,18 @@
+id: clm_biomechanics_sensor_bio_powers_noom_band_press_sensor
+type: claim
+theme_id: biomechanics
+claim: "On November 16, 2026, Sensor Bio announced that Noom Band uses Sensor Bio V2 hardware and its SDK and API to stream raw physiological data\u2014including heart rate, HRV, SpO2, sleep, and activity\u2014into Noom\u2019s app. Noom stated that it will include Noom Band in its Noom Health Weight, Med, Diabetes, and DPP programs for employer and health-plan clients in early 2027, with no additional up-front cost to payers."
+category: corporate
+source_ids:
+  - src_biomechanics_noom_band_puts_sensor_bio_s_validated_se
+date_of_evidence: "2026-11-16"
+evidence_at: "2026-11-16"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
