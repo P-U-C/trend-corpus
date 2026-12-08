@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_agents_can_now_manage_ai_gateway_through
+type: claim
+theme_id: llm-convergence
+claim: "On November 24, 2026, Vercel announced that agents connected through Vercel MCP can manage AI Gateway virtual models, routing rules, and spending budgets. Virtual models provide reusable model IDs, such as `vmc/coding-agent`, whose underlying model and settings can be changed without updating clients or redeploying applications; access requires team-level Vercel MCP access, required AI Gateway permissions, and remains subject to Vercel team permissions."
+category: technical
+source_ids:
+  - src_llm_convergence_agents_can_now_manage_ai_gateway_through
+date_of_evidence: "2026-11-24"
+evidence_at: "2026-11-24"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
