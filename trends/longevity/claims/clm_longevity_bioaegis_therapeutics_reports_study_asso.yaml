@@ -1,0 +1,18 @@
+id: clm_longevity_bioaegis_therapeutics_reports_study_asso
+type: claim
+theme_id: longevity
+claim: "On December 7, 2026, BioAegis Therapeutics reported results from the Leiden Longevity Study, which assessed 326 proteins in 944 nonagenarian siblings, 1,671 offspring, and 1,235 disease-free middle-aged participants. The release states that higher circulating gelsolin (GSN) was associated with lower all-cause mortality, including a 23% lower annual death risk per standard-deviation increase among nonagenarians, longer cardiometabolic healthspan, and higher familial-longevity scores."
+category: technical
+source_ids:
+  - src_longevity_bioaegis_therapeutics_reports_study_asso
+date_of_evidence: "2026-12-07"
+evidence_at: "2026-12-07"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
