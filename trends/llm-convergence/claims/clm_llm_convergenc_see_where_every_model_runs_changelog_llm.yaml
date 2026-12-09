@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_see_where_every_model_runs_changelog_llm
+type: claim
+theme_id: llm-convergence
+claim: "On December 8, 2026, LLM Gateway added inference-location metadata to every provider region in its model catalogue and `/v1/models` API, using `eu`, `uk`, `ch`, `us`, `apac`, `cn`, or `global` labels. The release added an EU region filter and enabled region-pinned requests such as `google-vertex/gemini-3.5-flash-lite:eu` with `X-No-Fallback: true`; Gemini models on Google Vertex AI and Claude models on Vertex AI gained specified EU regions where available."
+category: technical
+source_ids:
+  - src_llm_convergence_see_where_every_model_runs
+date_of_evidence: "2026-12-08"
+evidence_at: "2026-12-08"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
