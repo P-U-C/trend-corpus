@@ -1,0 +1,18 @@
+id: clm_defense_ai_booz_allen_cyber_weapon_index
+type: claim
+theme_id: defense-ai
+claim: "On December 8, 2026, Booz Allen Hamilton\u2019s Cyber Weapon Index ranked Claude Opus 5 highest at 86.5, followed by GPT-6 Astra at 80.5 and Claude Mythos at 80.0. The index averages its Vulnerability Research Score and Kill Chain Attainment Score, based on repeated tests in which models control an attacker machine in a controlled network and are verified using network traffic, host/security logs, domain-controller data, intrusion-detection sensors, and attacker transcripts."
+category: technical
+source_ids:
+  - src_defense_ai_booz_allen_cyber_weapon_index
+date_of_evidence: "2026-12-08"
+evidence_at: "2026-12-08"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
