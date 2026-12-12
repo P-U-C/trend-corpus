@@ -1,0 +1,18 @@
+id: clm_bci_neurotech_frontiers_decoding_sustained_covert_spat
+type: claim
+theme_id: bci-neurotech
+claim: "In a 25 November 2026 Frontiers in Neuroergonomics study, Jordy Thielen and colleagues at Radboud University analyzed EEG and eye-tracking data from 28 healthy participants in a two-choice covert-spatial-attention task using peripheral c-VEP, alpha-bandpower, and ERP signals. Hybrid classifiers combining the three signatures outperformed every single-signature pipeline for covert-attention decoding, with ERP the dominant contributor and alpha bandpower the most valuable complement."
+category: technical
+source_ids:
+  - src_bci_neurotech_decoding_sustained_covert_spatial_attent
+date_of_evidence: "2026-11-25"
+evidence_at: "2026-11-25"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
