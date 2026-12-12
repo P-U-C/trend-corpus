@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_litellm_now_routes_every_request_to_the
+type: claim
+theme_id: llm-convergence
+claim: "On November 12, 2026, Oracle published a reference implementation that uses LiteLLM to route OCI Generative AI requests across 20 models from OpenAI, Google, Meta, xAI, and Cohere through eight model groups. Oracle states that its trained classifier selects the cheapest route meeting a 75% quality bar and, on 73 held-out OCI requests, delivered 84% good answers at $0.306 versus 89% at $0.376 for always using reasoning models."
+category: technical
+source_ids:
+  - src_llm_convergence_litellm_now_routes_every_request_to_the
+date_of_evidence: "2026-11-12"
+evidence_at: "2026-11-12"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
