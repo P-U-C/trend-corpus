@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_route_requests_to_any_provider_that_offe
+type: claim
+theme_id: llm-convergence
+claim: "Cloudflare announced on December 2, 2026 that AI Gateway supports multi-provider routing, allowing a request for a model to be routed to any provider serving that model, including Anthropic Claude models through Anthropic or Google Vertex AI. Multi-provider routing becomes the default for new gateways on December 9, 2026; existing gateways retain their current providers until enabled, and users can configure preferred providers with the `cf-aig-provider-order` header and price-sort remaining providers with `cf-aig-provider-sort: price`."
+category: technical
+source_ids:
+  - src_llm_convergence_route_requests_to_any_provider_that_offe
+date_of_evidence: "2026-12-02"
+evidence_at: "2026-12-02"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

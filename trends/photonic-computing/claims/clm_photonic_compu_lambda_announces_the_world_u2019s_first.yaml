@@ -1,0 +1,18 @@
+id: clm_photonic_compu_lambda_announces_the_world_u2019s_first
+type: claim
+theme_id: photonic-computing
+claim: "On November 16, 2026, Lambda announced deployment of NVIDIA Photonics co-packaged-optics switches connecting more than 10,000 NVIDIA Blackwell Ultra GPUs at its Quebec campus. Lambda reported that the switches provide 144 800Gb/s ports, liquid cooling, and 18 removable external light sources; its benchmarks found identical throughput, lower latency at rack, scalable-unit, and pod scales, and median optic temperatures of 36\u00b0C versus 51\u00b0C for conventional pluggable optics."
+category: technical
+source_ids:
+  - src_photonic_computi_lambda_announces_the_world_s_first_large
+date_of_evidence: "2026-11-16"
+evidence_at: "2026-11-16"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
