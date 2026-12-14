@@ -1,0 +1,18 @@
+id: clm_robotics_human_serve_robotics_nvidia_t_mobile_and_nokia
+type: claim
+theme_id: robotics-humanoid
+claim: "On December 1, 2026, Serve Robotics reported a field trial at Dignity Health Sports Park in Carson, California, with NVIDIA, T-Mobile, Nokia, and AEG in which Serve robots used NVIDIA Cosmos 3 on T-Mobile AI-RAN infrastructure running Nokia anyRAN software for real-time conversations. Serve measured 276 ms visual-perception latency for NVIDIA Cosmos 3 Nano on T-Mobile\u2019s AI-RAN network versus 502 ms for the same model on the same GPU in a cloud data center, with equal reported accuracy; Cosmos 3 Edge returned responses in 158 ms on the AI-RAN trial using a fraction of one GPU."
+category: technical
+source_ids:
+  - src_robotics_humanoi_serve_robotics_nvidia_t_mobile_and_nokia
+date_of_evidence: "2026-12-01"
+evidence_at: "2026-12-01"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

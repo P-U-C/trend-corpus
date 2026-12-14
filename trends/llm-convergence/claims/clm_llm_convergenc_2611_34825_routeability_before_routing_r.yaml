@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2611_34825_routeability_before_routing_r
+type: claim
+theme_id: llm-convergence
+claim: "Yihang Lu, Denica Kjorvezir, Ana Gjorgjevikj, Carola Doerr, and Tome Eftimov introduced the Routeability Audit Protocol (RAP) and RouteabilityBench in arXiv:2611.34825, submitted November 25, 2026, as a retrospective audit of LLM-routing claims after a benchmark\u2013portfolio score matrix exists. Across four benchmarks and 66 LLMs, the paper reports that larger embedding sets, dimensionality reduction, selective abstention, clustering, and stronger regressors did not consistently outperform the single best model; positive routing evidence was concentrated in portfolio-dependent Omni-MATH settings."
+category: technical
+source_ids:
+  - src_llm_convergence_routeability_before_routing_routeability
+date_of_evidence: "2026-11-25"
+evidence_at: "2026-11-25"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
