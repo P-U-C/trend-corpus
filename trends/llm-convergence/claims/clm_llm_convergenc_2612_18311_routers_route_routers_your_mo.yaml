@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2612_18311_routers_route_routers_your_mo
+type: claim
+theme_id: llm-convergence
+claim: "In arXiv preprint 2612.18311, submitted by Jia Tang on 11 December 2026, MoE-as-a-Router (MoER) uses mixture-of-experts query-routing patterns to select an initial LLM and response-routing patterns to determine whether to call another model. Across four benchmarks, MoER exceeded all evaluated baselines at the best single model\u2019s cost, reporting average gains of 2.6\u20134.9 percentage points on four in-distribution splits and 1.7\u20133.4 points on three out-of-distribution splits; at 95% of the best single model\u2019s score, it reported 79.8% average savings in generation and verification costs."
+category: technical
+source_ids:
+  - src_llm_convergence_routers_route_routers_your_moe_s_interna
+date_of_evidence: "2026-12-11"
+evidence_at: "2026-12-11"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
