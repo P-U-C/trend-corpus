@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2612_12473_factorroute_cost_aware_confor
+type: claim
+theme_id: llm-convergence
+claim: "On 8 December 2026, Yijia Li, Maochao Xu, and Peng Zhao introduced FactorRoute, an LLM-routing method that combines marginal model-failure probabilities with a one-factor copula to estimate joint failures across model subsets. The paper establishes oracle optimality for its Lagrangian depth rule along prescribed model sequences and a finite-sample cost bound for calibrated routing; on RouterBench, it reports lower mean dollar cost than independence in 14 of 15 task\u2013target pairs and a tie in the remaining pair."
+category: technical
+source_ids:
+  - src_llm_convergence_factorroute_cost_aware_conformal_routing
+date_of_evidence: "2026-12-08"
+evidence_at: "2026-12-08"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
