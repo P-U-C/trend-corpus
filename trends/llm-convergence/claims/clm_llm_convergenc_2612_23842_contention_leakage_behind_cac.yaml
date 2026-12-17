@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2612_23842_contention_leakage_behind_cac
+type: claim
+theme_id: llm-convergence
+claim: "On 15 December 2026, Mahdi Alizadeh, Mohammadali Khodabandehlou, Amirmahdi Namjoo, Mengyuan Li, Bhaskar Krishnamachari, and Ramesh Govindan reported that RouteLeak tests across five open-source LLM routers found cache salting reduced cache-hit identification to near chance, while contention revealed victim activity behind three routers that matched requests on text alone. In a controlled comparison, a namespace-aware routing key reduced victim-prefix identification from 100% to 12%, against a 10% guessing baseline; the tests also found dropped chat salts and missing routing-key fields."
+category: technical
+source_ids:
+  - src_llm_convergence_contention_leakage_behind_cache_aware_ll
+date_of_evidence: "2026-12-15"
+evidence_at: "2026-12-15"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
