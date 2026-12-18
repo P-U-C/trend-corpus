@@ -1,0 +1,18 @@
+id: clm_nuclear_smr_centrus_energy_corp_news
+type: claim
+theme_id: nuclear-smr
+claim: "Centrus Energy Corp.\u2019s investor-relations news page includes a notice that its listed news releases were timely and accurate to the company\u2019s knowledge when issued, but may become obsolete and will not necessarily be updated. The supplied page text does not contain the content of the December 15, 2026 Tennessee-expansion release."
+category: corporate
+source_ids:
+  - src_nuclear_smr_centrus_energy_s_tennessee_expansion_dri
+date_of_evidence: "2026-12-15"
+evidence_at: "2026-12-15"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

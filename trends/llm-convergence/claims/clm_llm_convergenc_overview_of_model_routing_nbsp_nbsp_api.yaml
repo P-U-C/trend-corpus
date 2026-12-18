@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_overview_of_model_routing_nbsp_nbsp_api
+type: claim
+theme_id: llm-convergence
+claim: "On December 10, 2026, Google Cloud documented Public Preview model routing for API Gateway: a managed layer that accepts OpenAI-compatible prompt requests, transcodes them, and routes them to pre-deployed Gemini Enterprise Agent Platform Model Garden MaaS models, including Gemini, Anthropic Claude, and OpenAI GPT family models. Routing matches the JSON `model` field against OpenAPI 3.x routing rules or a default model, supports response streaming, and does not support OpenAPI 2.0, VPC Service Controls, gRPC, WebSockets, request-side streaming, or Gemini Live."
+category: technical
+source_ids:
+  - src_llm_convergence_overview_of_model_routing
+date_of_evidence: "2026-12-10"
+evidence_at: "2026-12-10"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
