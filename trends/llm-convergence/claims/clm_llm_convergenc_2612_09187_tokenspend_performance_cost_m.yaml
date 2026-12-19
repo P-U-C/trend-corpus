@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2612_09187_tokenspend_performance_cost_m
+type: claim
+theme_id: llm-convergence
+claim: "On 5 December 2026, Nader Alfares, Selena M. Kesidis, David J. Miller, and George Kesidis submitted TokenSpend (arXiv:2612.09187), a multi-model LLM routing framework that predicts task-resolution probability and expected output length to optimize a user utility function balancing success against token cost. Across 484 SWE-bench Verified tasks and 34 model candidates, its neural router achieved an 18.8% oracle selection rate and 16.6% mean regret under the paper\u2019s example utility setting, versus 2.9% and 32.0% for uniform random selection."
+category: technical
+source_ids:
+  - src_llm_convergence_tokenspend_performance_cost_management_f
+date_of_evidence: "2026-12-05"
+evidence_at: "2026-12-05"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

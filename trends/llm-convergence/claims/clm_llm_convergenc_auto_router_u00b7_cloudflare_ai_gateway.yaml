@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_auto_router_u00b7_cloudflare_ai_gateway
+type: claim
+theme_id: llm-convergence
+claim: "Cloudflare\u2019s AI Gateway Auto Router, documented as updated December 14, 2026, routes requests sent with the `cloudflare/auto` model by filtering eligible models for input compatibility, credentials, billing, spend limits, and provider health, then ranking candidates on expected quality and cost with fallback on service failure. Its default pool includes Anthropic Claude 5.5 models, Google Gemini 4 Neon, OpenAI GPT-6 Luna and GPT-6.2 Sol, xAI Grok 4.7, and DeepSeek V4.1 Flash; it supports Chat Completions, Responses, and Anthropic Messages APIs, but not WebSockets."
+category: technical
+source_ids:
+  - src_llm_convergence_auto_router
+date_of_evidence: "2026-12-14"
+evidence_at: "2026-12-14"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
