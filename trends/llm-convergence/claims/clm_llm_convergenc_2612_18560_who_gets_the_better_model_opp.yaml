@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2612_18560_who_gets_the_better_model_opp
+type: claim
+theme_id: llm-convergence
+claim: "Ting Zhou, Hongtao Lv, and Lei Liu\u2019s December 11, 2026 arXiv paper introduces PBShareRouter, an online LLM-routing controller for allocating a shared premium-model budget across multiple users. PBShareRouter uses primal-dual control, predicted upgrade gains and model charges, a global budget dual, and user-specific opportunity duals; on RouterBench and SPROUT, the authors report the highest average response quality and lower-tail opportunity coverage across six dataset-predictor settings averaged over request volumes and multi-user workloads."
+category: technical
+source_ids:
+  - src_llm_convergence_who_gets_the_better_model_opportunity_aw
+date_of_evidence: "2026-12-11"
+evidence_at: "2026-12-11"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

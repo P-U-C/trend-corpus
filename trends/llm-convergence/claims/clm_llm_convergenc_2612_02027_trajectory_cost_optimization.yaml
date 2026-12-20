@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2612_02027_trajectory_cost_optimization
+type: claim
+theme_id: llm-convergence
+claim: "Xueyang Li, Naihao Xu, Gelei Xu, Ching-Hao Chiu, Kun Huang, Danny Z. Chen, and Yiyu Shi introduced Boundary-Adaptive Bellman Routing (BABR) in arXiv:2612.02027, submitted December 1, 2026. BABR optimizes expected trajectory cost across finite acyclic multi-stage LLM model graphs while independently certifying selective-risk and minimum-automation-coverage constraints from finite samples. The paper reports that BABR outperformed topology-matched baselines in paired trajectory cost across its evaluated settings while retaining a certified operating region comparable to or larger than those baselines."
+category: technical
+source_ids:
+  - src_llm_convergence_trajectory_cost_optimization_for_multi_s
+date_of_evidence: "2026-12-01"
+evidence_at: "2026-12-01"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
