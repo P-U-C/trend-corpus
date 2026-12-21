@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2612_26120_why_llm_routing_is_hard
+type: claim
+theme_id: llm-convergence
+claim: "In \u201cWhy LLM Routing Is Hard,\u201d submitted to arXiv on 16 December 2026, Lucas Fievet reports that two identical 50%-success models can show 8.81 percentage points of expected apparent routing gain after ten independent evaluations per model and task despite no genuine routing advantage. Across SWE-bench Verified, Terminal-Bench 2.0, and SuperGPQA, four text-based routers did not outperform static model selection on 58 held-out tasks, while same-task cost savings at comparable observed quality varied substantially by benchmark."
+category: technical
+source_ids:
+  - src_llm_convergence_why_llm_routing_is_hard
+date_of_evidence: "2026-12-16"
+evidence_at: "2026-12-16"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
