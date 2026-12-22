@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_configure_model_routing_nbsp_nbsp_api_ga
+type: claim
+theme_id: llm-convergence
+claim: "Google Cloud documented on December 16, 2026 that API Gateway can route OpenAI-compatible prompt requests among pre-deployed Google Gemini, Anthropic Claude, and OpenAI models in Gemini Enterprise Agent Platform Model Garden using OpenAPI 3.x routing rules and a default-model fallback. The documented configuration supports targets including Google gemini-3.5-flash-lite, Anthropic claude-opus-4-7, and OpenAI gpt-oss-120b-maas, while requiring public HTTPS Google API endpoints and excluding VPC Service Controls and Private Service Connect configurations."
+category: technical
+source_ids:
+  - src_llm_convergence_configure_model_routing
+date_of_evidence: "2026-12-16"
+evidence_at: "2026-12-16"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
