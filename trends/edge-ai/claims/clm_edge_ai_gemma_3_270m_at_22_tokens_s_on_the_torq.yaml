@@ -1,0 +1,18 @@
+id: clm_edge_ai_gemma_3_270m_at_22_tokens_s_on_the_torq
+type: claim
+theme_id: edge-ai
+claim: "On December 16, 2026, Synaptics reported that its GPTQ INT4 implementation of Google Gemma 3 270M on the Astra SL2610\u2019s Torq NPU achieved 22 tokens/s decode speed, versus 7 tokens/s for BF16. Synaptics reported 40.8% HellaSwag accuracy for the INT4 NPU model versus 42.9% for BF16 in llama.cpp on CPU, and stated that the INT4 model reduced total weight storage from 408.6 MB to 118.2 MB."
+category: technical
+source_ids:
+  - src_edge_ai_gemma_3_270m_at_22_tokens_s_on_the_torq
+date_of_evidence: "2026-12-16"
+evidence_at: "2026-12-16"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
