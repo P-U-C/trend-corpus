@@ -1,0 +1,18 @@
+id: clm_biomechanics_peer_reviewed_study_supports_lem_surgica
+type: claim
+theme_id: biomechanics
+claim: "LEM Surgical announced on December 17, 2026 that a peer-reviewed North American Spine Society Journal study (DOI: 10.1016/j.xnsj.2026.100928) evaluated its Dynamis Robotic Surgical System in human cadaveric cervical spine specimens. The study reported that robotic stabilization reduced vertebral motion by up to 57.8% translationally and 57.4% rotationally; with stabilization and individual vertebra tracking, 0 of 36 screws exceeded 2 mm or 2 degrees of error, compared with 4 of 30 screws using standard robot-assisted navigation, and mean angular error declined 31.7%."
+category: technical
+source_ids:
+  - src_biomechanics_peer_reviewed_study_supports_lem_surgica
+date_of_evidence: "2026-12-17"
+evidence_at: "2026-12-17"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
