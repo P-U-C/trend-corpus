@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_dec_4th_2026_en_decide_first_generate_la
+type: claim
+theme_id: llm-convergence
+claim: "In a manually generated 200-message laptop test published December 4, 2026, Elastic community author Som reported that a two-tier router using Laya first and Claude Haiku 5.5 as fallback achieved 97.5% all-label accuracy at a 0.7 probability threshold, versus 98.0% for Haiku 5.5 alone. The router sent 94% of messages to the LLM, with estimated costs of $78 per 1 million decisions versus $60 for Haiku 5.5 alone and $1,401 for Claude Sonnet 4.6."
+category: technical
+source_ids:
+  - src_llm_convergence_decide_first_generate_later_cutting_llm
+date_of_evidence: "2026-12-04"
+evidence_at: "2026-12-04"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
