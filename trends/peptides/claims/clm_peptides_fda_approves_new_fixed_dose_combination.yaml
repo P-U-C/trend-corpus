@@ -1,0 +1,18 @@
+id: clm_peptides_fda_approves_new_fixed_dose_combination
+type: claim
+theme_id: peptides
+claim: "On December 17, 2026, the U.S. Food and Drug Administration approved Glemway, a fixed-dose subcutaneous combination of semaglutide and cagrilintide, for weight reduction and long-term maintenance in adults with obesity or with overweight plus at least one weight-related comorbidity. In the 68-week REDFINE-1 trial (NCT05567796), Glemway produced 20% body-weight reduction versus 3% with placebo; in REDEFINE-2 (NCT05394519) among adults with type 2 diabetes, it produced 14% versus 3%."
+category: regulatory
+source_ids:
+  - src_peptides_fda_approves_new_fixed_dose_combination
+date_of_evidence: "2026-12-17"
+evidence_at: "2026-12-17"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
