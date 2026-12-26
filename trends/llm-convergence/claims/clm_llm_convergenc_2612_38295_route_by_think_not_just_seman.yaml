@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2612_38295_route_by_think_not_just_seman
+type: claim
+theme_id: llm-convergence
+claim: "On 23 December 2026, Wenhao Li, Jiamei Li, Yanxin Yang, Ming Hu, and Geguang Pu submitted arXiv:2612.38295, introducing CogRouter for LLM routing. CogRouter combines a frozen Qwen3 embedding encoder, candidate capability descriptions, and learnable cognitive embeddings derived from historical response-quality performance; the authors report up to 13.81% higher routing quality on xRouteBench and 20.09% on RouterBench versus state-of-the-art routing methods."
+category: technical
+source_ids:
+  - src_llm_convergence_route_by_think_not_just_semantics_llm_ro
+date_of_evidence: "2026-12-23"
+evidence_at: "2026-12-23"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

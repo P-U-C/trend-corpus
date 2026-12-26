@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_2612_33781_one_audit_many_service_target
+type: claim
+theme_id: llm-convergence
+claim: "In arXiv:2612.33781, submitted by Minxuan Hu and Qishi Zhan on 21 December 2026, simultaneous exact bounds produced a reusable support map for selecting LLM-routing policies and numerical accepted-error and coverage commitments from one audit. Across LLMRouterBench, SPROUT, and xRouteBench, twelve-target joint selection produced 39.5%\u201348.9% threshold crossings across six benchmark/router settings, versus 0%\u20131.7% under certification; certified deployment was approximately 79% on LLMRouterBench and 100% on SPROUT and xRouteBench."
+category: technical
+source_ids:
+  - src_llm_convergence_one_audit_many_service_targets_preventin
+date_of_evidence: "2026-12-21"
+evidence_at: "2026-12-21"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
