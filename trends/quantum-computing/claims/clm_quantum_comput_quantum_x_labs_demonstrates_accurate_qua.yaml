@@ -1,0 +1,18 @@
+id: clm_quantum_comput_quantum_x_labs_demonstrates_accurate_qua
+type: claim
+theme_id: quantum-computing
+claim: "On November 20, 2026, Quantum X Labs Inc. reported executing a 16-qubit algorithm on IBM\u2019s Fez superconducting quantum processor to simulate 140 keV photon transport through a two-dimensional tungsten collimator. The company reported root-mean-square deviations of approximately 0.03\u20130.04 versus exact classical statevector simulations across 4,096 quantum shots per measurement point, and stated that the experiment did not implement amplitude estimation or demonstrate an efficiency advantage over GPU-based methods."
+category: technical
+source_ids:
+  - src_quantum_computin_quantum_x_labs_demonstrates_accurate_qua
+date_of_evidence: "2026-11-20"
+evidence_at: "2026-11-20"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

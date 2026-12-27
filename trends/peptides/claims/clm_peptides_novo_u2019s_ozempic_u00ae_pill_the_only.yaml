@@ -1,0 +1,18 @@
+id: clm_peptides_novo_u2019s_ozempic_u00ae_pill_the_only
+type: claim
+theme_id: peptides
+claim: "On December 3, 2026, Novo Nordisk announced that the FDA approved a higher 25 mg dose of Ozempic\u00ae oral semaglutide for adults with type 2 diabetes. Novo Nordisk described Ozempic\u00ae as the only oral GLP-1 peptide for this adult population."
+category: regulatory
+source_ids:
+  - src_peptides_novo_s_ozempic_pill_the_only_oral_glp_1
+date_of_evidence: "2026-12-03"
+evidence_at: "2026-12-03"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
