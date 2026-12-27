@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_ai_gateway_auto_routing_vercel_documenta
+type: claim
+theme_id: llm-convergence
+claim: "Vercel\u2019s AI Gateway documentation, updated December 23, 2026, states that its public-beta `vercel/auto` model ID uses a decision model to classify text requests into Light, Standard, Advanced, or Frontier difficulty tiers and routes each request to a target model based on capability and price. Vercel bills a `vercel/auto` request as up to two standard requests: a `vercel/decision` classification call when one runs and the selected model-provider generation."
+category: technical
+source_ids:
+  - src_llm_convergence_ai_gateway_auto_routing
+date_of_evidence: "2026-12-23"
+evidence_at: "2026-12-23"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

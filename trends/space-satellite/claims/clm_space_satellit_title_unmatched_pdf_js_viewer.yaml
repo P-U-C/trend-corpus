@@ -1,0 +1,18 @@
+id: clm_space_satellit_title_unmatched_pdf_js_viewer
+type: claim
+theme_id: space-satellite
+claim: "The Planet investor-relations URL dated 2026-12-10 resolves in a PDF.js viewer interface. The retrieved text identifies no Planet presentation title, financial figures, operational data, dates beyond the provided publication date, or satellite-related statements."
+category: technical
+source_ids:
+  - src_space_satellite_planet_fiscal_3q_27_update_presentation
+date_of_evidence: "2026-12-10"
+evidence_at: "2026-12-10"
+schema_version: 1
+confidence: 0.5
+discovery: auto
+review_state: pending
+publisher_tier: primary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

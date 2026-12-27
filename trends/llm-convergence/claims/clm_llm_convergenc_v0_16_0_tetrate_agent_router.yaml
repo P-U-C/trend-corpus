@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_v0_16_0_tetrate_agent_router
+type: claim
+theme_id: llm-convergence
+claim: "Tetrate\u2019s Agent Router v0.16.0, released December 10, 2026, enables smart routing by default and adds virtual models whose judges can be catalog models with mode `decision`, including direct System One calls through `POST /v1/systemone`. The release adds virtual-model totals covering requests, tokens, tier costs, judge cost, and estimated savings against the Capable model, while exposing selected-model and routing-reason telemetry in access logs and metrics."
+category: technical
+source_ids:
+  - src_llm_convergence_v0_16_0
+date_of_evidence: "2026-12-10"
+evidence_at: "2026-12-10"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
