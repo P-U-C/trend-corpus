@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_dynamic_llm_routing_on_vertex_ai_cut_inf
+type: claim
+theme_id: llm-convergence
+claim: "In a Google Developer forums article published November 23, 2026, Google Cloud FDEs Ajay Verma and Ankul Jain described a training-free dynamic LLM router for Vertex AI/Gemini Enterprise Agent Platform that routes prompts by `gemini-embedding-001` embeddings, Vector Search k-NN retrieval, and Cloud Firestore model-label metadata. The design uses a cosine-distance threshold of 0.1 to send unmatched prompts to `gemini-4-hydrogen` and supports routing among Gemini 4 models, `gemma-4-12b-it`, and Meta\u2019s `llama-4-scout`."
+category: technical
+source_ids:
+  - src_llm_convergence_dynamic_llm_routing_on_gemini_enterprise
+date_of_evidence: "2026-11-23"
+evidence_at: "2026-11-23"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.

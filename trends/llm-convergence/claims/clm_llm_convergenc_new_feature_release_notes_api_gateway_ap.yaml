@@ -1,0 +1,18 @@
+id: clm_llm_convergenc_new_feature_release_notes_api_gateway_ap
+type: claim
+theme_id: llm-convergence
+claim: "Alibaba Cloud\u2019s API Gateway AI Gateway release notes state that, in November 2026, its multi-tenant Enterprise edition gateways supported public-network, private-network, or combined access, with private access through PrivateLink. The same release increased the default QPS for newly created AI Serverless Enterprise edition gateways from 500 to 2,000."
+category: technical
+source_ids:
+  - src_llm_convergence_ai_gateway_new_feature_release_notes
+date_of_evidence: "2026-12-26"
+evidence_at: "2026-12-26"
+schema_version: 1
+confidence: 0.4
+discovery: auto
+review_state: pending
+publisher_tier: secondary
+notes: >
+  Written by scripts/promote_claims.py from the single source cited
+  above and not yet reviewed. It states only what that source
+  establishes; anything beyond it is a defect, not a feature.
